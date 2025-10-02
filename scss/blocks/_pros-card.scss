@@ -1,0 +1,86 @@
+.pros-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    margin: 0;
+    background: $color-solitude-1;
+    border-radius: 12px;
+    height: 100%;
+    width: 100%;
+    min-height: 200px;
+
+    @include vp-768 {
+        min-height: 280px;
+        width: 100%;
+    }
+
+    @include vp-1024 {
+        min-height: 244px;
+        background-color: transparent;
+        align-items: center;
+        text-align: center;
+        padding: 0;
+        width: 100%;
+    }
+    
+    &__background {
+        height: 32px;
+        margin: 0;
+        padding: 0;
+
+        @include vp-1024 {
+            width: 64px;
+            height: 64px;
+            background-color: $color-royal-blue-1;
+            flex-shrink: 0;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+    }
+
+    &__icon {
+        color: $color-black-russian;
+        margin: 0;
+        padding: 0;
+
+        @include vp-1024 {
+            color: $color-white;
+
+        }
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 24px;
+        padding: 0;
+        margin: 0;
+        color: $color-black-russian;
+
+        @include vp-1024 {
+            font-size: 24px;
+            line-height: 28px;
+        }
+
+    }
+
+    &__text {
+        padding: 0;
+        margin: 0;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 18px;
+        color: $color-storm-grey-3;
+    }
+
+    &__link {
+        padding: 0;
+        margin: 0;
+        color: $color-royal-blue-1;
+        cursor: pointer;
+    }
+}
